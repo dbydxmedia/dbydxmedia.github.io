@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Service suspended: subscription expired</title>
+<style>
+  :root { color-scheme: light; --bg:#eceff1; --card:#fff; --ink:#17202a; --muted:#4d5965; --warn:#ffc400; --stop:#b3261e; }
+  @media (prefers-color-scheme: dark) {
+    :root { color-scheme: dark; --bg:#12171d; --card:#1c232b; --ink:#f2f4f5; --muted:#b7c0c9; --stop:#ff8a80; }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px;
+         background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { width: 100%; max-width: 520px; background: var(--card); border-radius: 10px; overflow: hidden;
+         text-align: center; box-shadow: 0 10px 30px rgba(0,0,0,.15); }
+  .tape { height: 18px; background: repeating-linear-gradient(45deg, var(--warn) 0 18px, #17202a 18px 36px); }
+  .content { padding: 36px 28px; }
+  svg { width: 88px; height: 80px; margin-bottom: 18px; }
+  h1 { font-size: 1.75rem; line-height: 1.25; margin-bottom: 12px; }
+  .status { color: var(--stop); font-weight: 700; margin-bottom: 14px; }
+  p { color: var(--muted); }
+  .note { margin-top: 24px; padding-top: 18px; border-top: 1px solid rgba(128,128,128,.3); font-size: .95rem; }
+</style>
+</head>
+<body>
+  <main role="alert">
+    <div class="tape"></div>
+    <div class="content">
+      <svg viewBox="0 0 100 90" aria-hidden="true">
+        <path d="M50 5 L96 85 H4 Z" fill="#ffc400" stroke="#ffc400" stroke-width="8" stroke-linejoin="round"/>
+        <rect x="45" y="30" width="10" height="30" rx="5" fill="#17202a"/>
+        <circle cx="50" cy="72" r="6" fill="#17202a"/>
+      </svg>
+      <h1>Your subscription has expired</h1>
+      <div class="status">Services for this website have been stopped.</div>
+      <p>Renew your subscription or choose a new plan to restore the website and continue using its benefits.</p>
+      <p class="note">If you own this website, please contact your service provider to renew. If you are a visitor, please check back later.</p>
+    </div>
+    <div class="tape"></div>
+  </main>
+</body>
+</html>
